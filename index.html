@@ -784,7 +784,7 @@ const stories = [
    diesen Wert auf false setzen.
 */
 
-const PREVIEW_MODE = true;
+const PREVIEW_MODE = false;
 
 
 /* ==========================================
@@ -796,7 +796,7 @@ const currentDate = new Date();
 function isAvailable(day) {
 
   // Im Vorschau-Modus sind alle Türchen freigegeben.
-  if (PREVIEW_MODE) return false;
+  if (PREVIEW_MODE) return true;
 
   // Im echten Modus nur im Dezember 2026.
   // Türchen 1 ab dem 1. Dezember,
